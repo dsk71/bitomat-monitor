@@ -9,10 +9,10 @@
     },
     "1186": {
       "online": true,
-      "pln": 650.0,
-      "cash_available": true,
-      "since": "2026-12-07T10:50:35.792604+01:00",
-      "low_alerted": true
+      "pln": 0.0,
+      "cash_available": false,
+      "since": "2026-12-07T11:01:08.788240+01:00",
+      "low_alerted": false
     },
     "1764": {
       "online": true,
@@ -25,7 +25,7 @@
   "api_fail_count": 0,
   "last_heartbeat": "2026-09-22",
   "promo_active": false,
-  "last_brief": "2026-12-06",
+  "last_brief": "2026-12-07",
   "fee_levels_active": [
     2.5,
     5.0
