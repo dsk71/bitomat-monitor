@@ -9,16 +9,16 @@
     },
     "1186": {
       "online": true,
-      "pln": 38100.0,
+      "pln": 37500.0,
       "cash_available": true,
-      "since": "2026-12-08T17:30:55.272313+01:00",
+      "since": "2026-12-08T21:10:48.719276+01:00",
       "low_alerted": false
     },
     "1764": {
       "online": true,
-      "pln": 16850.0,
+      "pln": 12850.0,
       "cash_available": true,
-      "since": "2026-12-08T21:01:06.895959+01:00",
+      "since": "2026-12-08T21:10:48.719276+01:00",
       "low_alerted": false
     }
   },
@@ -30,7 +30,7 @@
     2.5,
     5.0
   ],
-  "fee_last": 1.47,
+  "fee_last": 1.49,
   "fee_armed": false,
   "tg_commands": "stan|raport|pomoc",
   "tg_offset": 286049767,
