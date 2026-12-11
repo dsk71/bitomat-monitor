@@ -16,21 +16,21 @@
     },
     "1764": {
       "online": true,
-      "pln": 29700.0,
+      "pln": 27700.0,
       "cash_available": true,
-      "since": "2026-12-11T10:50:44.020347+01:00",
+      "since": "2026-12-11T11:01:07.240951+01:00",
       "low_alerted": false
     }
   },
   "api_fail_count": 0,
   "last_heartbeat": "2026-09-22",
   "promo_active": false,
-  "last_brief": "2026-12-10",
+  "last_brief": "2026-12-11",
   "fee_levels_active": [
     2.5,
     5.0
   ],
-  "fee_last": 1.4,
+  "fee_last": 1.41,
   "fee_armed": false,
   "tg_commands": "stan|raport|pomoc",
   "tg_offset": 286049767,
