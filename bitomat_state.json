@@ -9,10 +9,10 @@
     },
     "1186": {
       "online": true,
-      "pln": 200.0,
-      "cash_available": true,
-      "since": "2026-12-12T15:10:34.942779+01:00",
-      "low_alerted": true
+      "pln": 0.0,
+      "cash_available": false,
+      "since": "2026-12-12T16:40:35.934518+01:00",
+      "low_alerted": false
     },
     "1764": {
       "online": true,
