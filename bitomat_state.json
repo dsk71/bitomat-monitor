@@ -16,9 +16,9 @@
     },
     "1764": {
       "online": true,
-      "pln": 0.0,
-      "cash_available": false,
-      "since": "2026-12-11T17:01:07.413090+01:00",
+      "pln": 33700.0,
+      "cash_available": true,
+      "since": "2026-12-12T17:50:37.151852+01:00",
       "low_alerted": false
     }
   },
