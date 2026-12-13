@@ -9,9 +9,9 @@
     },
     "1186": {
       "online": true,
-      "pln": 7250.0,
+      "pln": 6900.0,
       "cash_available": true,
-      "since": "2026-12-13T20:40:41.261964+01:00",
+      "since": "2026-12-14T00:50:32.109136+01:00",
       "low_alerted": true
     },
     "1764": {
@@ -30,7 +30,7 @@
     2.5,
     5.0
   ],
-  "fee_last": 1.93,
+  "fee_last": 1.95,
   "fee_armed": false,
   "tg_commands": "stan|raport|pomoc",
   "tg_offset": 286049767,
