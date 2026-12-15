@@ -38996,3 +38996,6 @@ timestamp,atm_id,miejsce,pln,gotowka_dostepna,online
 2026-12-15 14:30:42,867,"Wrocław, Kleczkowska 5",40500.0,1,1
 2026-12-15 14:30:42,1186,"Wrocław, Kuźnicza 31",31250.0,1,1
 2026-12-15 14:30:42,1764,"Wrocław, Czekoladowa 7-9 Aleja Bielany",37750.0,1,1
+2026-12-15 14:40:26,867,"Wrocław, Kleczkowska 5",40500.0,1,1
+2026-12-15 14:40:26,1186,"Wrocław, Kuźnicza 31",31250.0,1,0
+2026-12-15 14:40:26,1764,"Wrocław, Czekoladowa 7-9 Aleja Bielany",37750.0,1,1
