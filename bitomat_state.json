@@ -2,9 +2,9 @@
   "atms": {
     "867": {
       "online": true,
-      "pln": 7700.0,
+      "pln": 5200.0,
       "cash_available": true,
-      "since": "2026-12-19T17:20:28.510124+01:00",
+      "since": "2026-12-19T21:50:29.552636+01:00",
       "low_alerted": true
     },
     "1186": {
