@@ -1,24 +1,24 @@
 {
   "atms": {
     "867": {
-      "online": false,
-      "pln": null,
-      "cash_available": null,
-      "since": "2026-12-19T06:30:40.366735+01:00",
+      "online": true,
+      "pln": 26400.0,
+      "cash_available": true,
+      "since": "2026-12-19T06:40:29.318765+01:00",
       "low_alerted": false
     },
     "1186": {
-      "online": false,
-      "pln": null,
-      "cash_available": null,
-      "since": "2026-12-19T06:30:40.366735+01:00",
+      "online": true,
+      "pln": 20050.0,
+      "cash_available": true,
+      "since": "2026-12-19T06:40:29.318765+01:00",
       "low_alerted": false
     },
     "1764": {
-      "online": false,
-      "pln": null,
-      "cash_available": null,
-      "since": "2026-12-19T06:30:40.366735+01:00",
+      "online": true,
+      "pln": 20450.0,
+      "cash_available": true,
+      "since": "2026-12-19T06:40:29.318765+01:00",
       "low_alerted": false
     }
   },
@@ -30,7 +30,7 @@
     2.5,
     5.0
   ],
-  "fee_last": 1.94,
+  "fee_last": 1.93,
   "fee_armed": false,
   "tg_commands": "stan|raport|pomoc",
   "tg_offset": 286049767,
