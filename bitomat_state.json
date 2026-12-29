@@ -29,10 +29,10 @@
   "fee_levels_active": [
     5.0
   ],
-  "fee_last": 3.48,
+  "fee_last": 3.47,
   "fee_armed": false,
   "tg_commands": "stan|raport|pomoc",
-  "tg_offset": 286049767,
+  "tg_offset": 286049768,
   "fee_window_start": "2026-12-29T11:30:55.685597+01:00",
   "fee_window_min": 3.3277108433735068,
   "fee_close_warned": false,
