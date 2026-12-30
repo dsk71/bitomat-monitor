@@ -1,24 +1,24 @@
 {
   "atms": {
     "867": {
-      "online": true,
-      "pln": 0.0,
-      "cash_available": false,
-      "since": "2026-12-30T11:40:27.092479+01:00",
+      "online": false,
+      "pln": null,
+      "cash_available": null,
+      "since": "2026-12-30T13:20:35.479511+01:00",
       "low_alerted": false
     },
     "1186": {
-      "online": true,
-      "pln": 0.0,
-      "cash_available": false,
-      "since": "2026-12-30T11:40:27.092479+01:00",
+      "online": false,
+      "pln": null,
+      "cash_available": null,
+      "since": "2026-12-30T13:20:35.479511+01:00",
       "low_alerted": false
     },
     "1764": {
-      "online": true,
-      "pln": 27250.0,
-      "cash_available": true,
-      "since": "2026-12-30T11:40:27.092479+01:00",
+      "online": false,
+      "pln": null,
+      "cash_available": null,
+      "since": "2026-12-30T13:20:35.479511+01:00",
       "low_alerted": false
     }
   },
