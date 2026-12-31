@@ -25,11 +25,11 @@
   "api_fail_count": 0,
   "last_heartbeat": "2026-09-22",
   "promo_active": false,
-  "last_brief": "2026-12-30",
+  "last_brief": "2026-12-31",
   "fee_levels_active": [
     5.0
   ],
-  "fee_last": 3.51,
+  "fee_last": 3.58,
   "fee_armed": false,
   "tg_commands": "stan|raport|pomoc",
   "tg_offset": 286049768,
