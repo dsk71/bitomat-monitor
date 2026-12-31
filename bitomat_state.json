@@ -2,10 +2,10 @@
   "atms": {
     "867": {
       "online": true,
-      "pln": 500.0,
-      "cash_available": true,
-      "since": "2026-12-31T14:40:45.617937+01:00",
-      "low_alerted": true
+      "pln": 0.0,
+      "cash_available": false,
+      "since": "2026-12-31T14:50:31.545751+01:00",
+      "low_alerted": false
     },
     "1186": {
       "online": true,
@@ -29,7 +29,7 @@
   "fee_levels_active": [
     5.0
   ],
-  "fee_last": 3.47,
+  "fee_last": 3.49,
   "fee_armed": false,
   "tg_commands": "stan|raport|pomoc",
   "tg_offset": 286049768,
