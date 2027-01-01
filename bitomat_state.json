@@ -22,13 +22,13 @@
       "low_alerted": true
     }
   },
-  "api_fail_count": 1,
+  "api_fail_count": 0,
   "last_heartbeat": "2026-09-22",
   "promo_active": false,
   "last_brief": "2027-01-01",
   "fee_levels_active": [],
-  "fee_last": 7.85,
-  "fee_armed": false,
+  "fee_last": 8.07,
+  "fee_armed": true,
   "tg_commands": "stan|raport|pomoc",
   "tg_offset": 286049768,
   "fee_window_start": "2026-12-29T11:30:55.685597+01:00",
